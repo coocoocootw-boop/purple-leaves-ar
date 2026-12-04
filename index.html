@@ -14,9 +14,11 @@
     vr-mode-ui="enabled: false"
     device-orientation-permission-ui="enabled: false">
     <a-assets>
-      <a-asset-item id="leaves" src="./AR01.glb"></a-asset-item>
+<a-asset-item id="leaves" src="./AR01.glb?v=2"></a-asset-item>
     </a-assets>
     <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+<a-light type="ambient" color="#FFFFFF" intensity="0.8"></a-light>
+<a-light type="directional" color="#FFF5E0" intensity="1.2" position="1 2 3"></a-light>
     <a-entity mindar-image-target="targetIndex: 0">
       <a-gltf-model
         src="#leaves"
@@ -28,3 +30,4 @@
   </a-scene>
 </body>
 </html>
+
